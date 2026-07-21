@@ -1,6 +1,6 @@
 ```
 ╔══════════════════════════════════════════════════════════════════════════════════╗
-║   "Data tells stories. I build systems that help people understand them."        ║
+║   "Data tells stories. I build systems that help people understand them"         ║
 ╚══════════════════════════════════════════════════════════════════════════════════╝
 ```
 
