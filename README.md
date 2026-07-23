@@ -147,9 +147,9 @@ What I built, end to end:
 ## 💼 Experience
 
 ```
-📅 Apr – May 2026   Data Science & ML Intern         UpSkill Campus
-📅 Jan – Feb 2026   Data Science Intern              Navodita Infotech
-📅 Oct 2025–Jan 2026  Data Science Intern            Unified Mentor Pvt. Ltd.
+📅 Apr – May 2026     Data Science & ML Intern         UpSkill Campus
+📅 Jan – Feb 2026     Data Science Intern              Navodita Infotech
+📅 Oct 2025–Jan 2026  Data Science Intern              Unified Mentor Pvt. Ltd.
 ```
 
 ---
