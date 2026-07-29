@@ -11,7 +11,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Atharva%20Desai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-desai-3b24142a8)
 [![GitHub](https://img.shields.io/badge/GitHub-athhh07-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/athhh07)
 [![Gmail](https://img.shields.io/badge/Gmail-desaiatharva703-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:desaiatharva703@gmail.com)
-[![Live App](https://img.shields.io/badge/🚀%20Live%20App-RBI%20Alert%20Desk-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://rbi-alertdesk.streamlit.app/)
 
 <br/>
 
