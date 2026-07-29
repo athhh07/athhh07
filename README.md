@@ -21,7 +21,7 @@
 
 ---
 
-## 🧠 About Me
+## 🧑‍🎓 Let Me Introduce Myself
 
 ```python
 atharva = {
@@ -37,59 +37,7 @@ atharva = {
 
 ---
 
-## 🏆 Most Recent Project
-
-<div align="center">
-
-<a href="https://rbi-alertdesk.streamlit.app/">
-<img src="https://img.shields.io/badge/★%20Most%20Complex%20Project-End--to--End%20NLP%20Pipeline%20on%20Real%20Indian%20Regulatory%20Data-0B5ED7?style=for-the-badge&labelColor=0F172A" />
-</a>
-
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="60%">
-
-### 🏦 [RBI Alert Desk](https://rbi-alertdesk.streamlit.app/)
-**AI-Powered RBI Circular Intelligence & Compliance Assistant**
-
-Indian banks receive **400+ RBI circulars/year**. Manually triaging every one risks missing urgent deadlines and regulatory penalties.
-
-**RBI Alert Desk solves this automatically** — paste any circular, get its urgency classification, deadlines, penalties, affected entities, and a compliance summary in seconds.
-
-[![Live App](https://img.shields.io/badge/▶%20Try%20Live%20App-rbi--alertdesk.streamlit.app-FF4B4B?style=flat-square&logo=streamlit)](https://rbi-alertdesk.streamlit.app/)
-[![Source](https://img.shields.io/badge/📁%20Source%20Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/athhh07/RBI-AlertDesk)
-![Accuracy](https://img.shields.io/badge/Model%20Accuracy-83.33%25-198754?style=flat-square)
-![Circulars](https://img.shields.io/badge/Circulars%20Scraped-792-0B5ED7?style=flat-square)
-
-</td>
-<td width="40%" align="center">
-
-**Tech Used**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Pipeline**
-
-`Scraping` → `EDA` → `Labeling` → `TF-IDF` → `Random Forest` → `Extraction` → `Dashboard`
-
-**Labels**
-
-🔴 `URGENT` · 🟠 `OPERATIONAL` · 🟢 `INFO`
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏗️ All Projects
+## 🧑‍💻 Projects I've Done
 
 <div align="center">
 
@@ -111,12 +59,12 @@ Indian banks receive **400+ RBI circulars/year**. Manually triaging every one ri
 
 <div align="center">
 
-**Languages**
+**🗣️ Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Data & Visualization**
+**📊 Data & Visualization**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -125,20 +73,20 @@ Indian banks receive **400+ RBI circulars/year**. Manually triaging every one ri
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-**Machine Learning & NLP**
+**🤖 Machine Learning & NLP**
 
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-016A70?style=for-the-badge&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge&logo=python&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-8E44AD?style=for-the-badge&logoColor=white)
 
-**Deep Learning**
+**🧑‍🔬 Deep Learning**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-**Deployment & Tools**
+**⚙️ Deployment & Tools**
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
