@@ -38,7 +38,7 @@ atharva = {
 
 ---
 
-## 🏆 Featured Project
+## 🏆 Most Recent Project
 
 <div align="center">
 
