@@ -21,7 +21,7 @@
 
 ---
 
-## 🧑‍🎓 Let Me Introduce Myself
+## 🧑‍🎓 Let Me Introduce Myself:
 
 ```python
 atharva = {
@@ -37,7 +37,7 @@ atharva = {
 
 ---
 
-## 🧑‍💻 Projects I've Done
+## 🧑‍💻 Projects I've Done:
 
 <div align="center">
 
@@ -55,16 +55,16 @@ atharva = {
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack:
 
 <div align="center">
 
-**🗣️ Languages**
+**🗣️ Languages**:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**📊 Data & Visualization**
+**📊 Data & Visualization**:
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -73,20 +73,20 @@ atharva = {
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-**🤖 Machine Learning & NLP**
+**🤖 Machine Learning & NLP**:
 
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-016A70?style=for-the-badge&logoColor=white)
 ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge&logo=python&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-8E44AD?style=for-the-badge&logoColor=white)
 
-**🧑‍🔬 Deep Learning**
+**🧑‍🔬 Deep Learning**:
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-**⚙️ Deployment & Tools**
+**⚙️ Deployment & Tools**:
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -99,7 +99,7 @@ atharva = {
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats:
 
 <div align="center">
 
@@ -108,17 +108,17 @@ atharva = {
 
 <br/>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=athhh07&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&ring=0B5ED7&fire=FF4B4B&currStreakLabel=0B5ED7)](https://github.com/athhh07)
+[![GitHub Streak:](https://streak-stats.demolab.com/?user=athhh07&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&ring=0B5ED7&fire=FF4B4B&currStreakLabel=0B5ED7)](https://github.com/athhh07)
 
 <br/>
 
-[![Atharva's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=athhh07&theme=tokyo-night&hide_border=true&area=true&color=0B5ED7&line=0B5ED7&point=FF4B4B)](https://github.com/athhh07)
+[![Atharva's Activity Graph:](https://github-readme-activity-graph.vercel.app/graph?username=athhh07&theme=tokyo-night&hide_border=true&area=true&color=0B5ED7&line=0B5ED7&point=FF4B4B)](https://github.com/athhh07)
 
 </div>
 
 ---
 
-## 💼 Experience
+## 💼 Experience:
 
 <div align="center">
 
@@ -132,7 +132,7 @@ atharva = {
 
 ---
 
-## 🏅 Certifications
+## 🏅 Certifications:
 
 <div align="center">
 
@@ -146,7 +146,7 @@ atharva = {
 
 ---
 
-## 🎯 2025–2026 Goals
+## 🎯 2025–2026 Goals:
 
 <div align="center">
 
@@ -165,7 +165,7 @@ atharva = {
 
 ---
 
-## 📫 Let's Connect
+## 📫 Let's Connect:
 
 <div align="center">
 
