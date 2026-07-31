@@ -31,7 +31,7 @@ atharva = {
     "focus"     : ["ML-Backed Analytics", "Machine Learning", "Statistics", "MLOps"],
     "building"  : "End-to-end ML pipelines that solve real business problems",
     "currently" : "Open to Jr. Data Science & Analytics roles 💼",
-    "belief"    : "Data tells stories. I build systems that help people understand them.",
+    "belief"    : "Data tells stories. I build systems that help people understand them."
 }
 ```
 
