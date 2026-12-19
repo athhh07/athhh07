@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0B5ED7&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Atharva+Desai+%F0%9F%91%8B;Aspiring+Data+Scientist+%F0%9F%A4%96;NLP+%C2%B7+ML+%C2%B7+Computer+Vision+%C2%B7+MLOps;Building+things+that+matter+%F0%9F%9A%80;Open+to+Jr.+Data+Science+roles+%F0%9F%92%BC" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0B5ED7&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Atharva+Desai+%F0%9F%91%8B;Aspiring+Data+Scientist+%F0%9F%A4%96;NLP+%C2%B7+ML+%C2%B7+Deep+Learning+%C2%B7+MLOps;Building+things+that+matter+%F0%9F%9A%80;Open+to+Jr.+Data+Science+roles+%F0%9F%92%BC" alt="Typing SVG" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12,20&height=130&section=header&text=&fontSize=0" />
 
