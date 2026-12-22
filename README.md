@@ -45,10 +45,8 @@ atharva = {
 |---|---|---|---|---|
 | 🏦 | **[RBI Alert Desk](https://github.com/athhh07/RBI-AlertDesk)** | AI compliance assistant — classifies RBI circulars, extracts deadlines, penalties & entities | TF-IDF · Random Forest · Selenium · Streamlit | [▶ Live](https://rbi-alertdesk.streamlit.app/) |
 | 🧠 | **[NeuroPlus AI](https://github.com/athhh07/Neuroplus-AI-Brain-Tumor-Classifier)** | Brain MRI tumor classifier — glioma / meningioma / pituitary / none · ~89% accuracy | TensorFlow · MobileNetV2 · Transfer Learning | [▶ Live](https://neuroplus.streamlit.app/) |
-| 🛰️ | **[Satellite Damage Detection](https://github.com/athhh07/Satellite-Infrastructure-Damage-Detection)** | Infrastructure damage detection from satellite imagery — end-to-end CV pipeline | Python · Scikit-Learn · Computer Vision | — |
 | 📊 | **[Churn Risk Analyzer](https://github.com/athhh07/Customer-Churn-Prediction-and-Risk-Analyzer)** | Real-time churn prediction with behavioral risk scoring | XGBoost · Scikit-Learn · Streamlit | [▶ Live](https://customer-churn-prediction-and-risk-analyzer.streamlit.app/) |
 | 🫁 | **[VisionTech Pneumonia](https://github.com/athhh07/VisionTech-AI-Powered-Pneumonia-Detection-)** | Pneumonia detection from chest X-ray images using deep CNN | TensorFlow · Keras · CNN · Streamlit | [▶ Live](https://visiontech.streamlit.app/) |
-| 🚦 | **[Smart City Traffic](https://github.com/athhh07/Smart-City-Traffic-Analysis)** | Urban traffic pattern analysis — congestion hotspots & city planning insights | Pandas · Matplotlib · Seaborn | — |
 | ✈️ | **[Flight Price Predictor](https://github.com/athhh07/Flight-Price-and-Customer-Satisfaction-Prediction-System)** | Dual prediction — ticket pricing + customer satisfaction scoring | Scikit-Learn · Pandas · Streamlit | [▶ Live](https://flight-price-and-customer-satisfaction-prediction-system.streamlit.app/) |
 
 </div>
